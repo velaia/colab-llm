@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "google-colab": {
+      "command": "colab-mcp-bridge",
+      "args": []
+    }
+  }
+}

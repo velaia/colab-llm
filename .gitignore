@@ -1,0 +1,14 @@
+.secrets/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+*.log
+.DS_Store
+client_secret*.json
+oauth_token.json
+runtime_state.json

@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "colab-llm"
+version = "0.1.0"
+description = "Headless on-demand llama.cpp LLM inference server on Google Colab GPUs (G4 Blackwell, A100, L4, T4)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Daniel N. Lang" }]
+keywords = ["google-colab", "llama-cpp", "llm", "inference", "tailscale", "mcp", "blackwell", "a100"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.scripts]
+colab-llm = "colab_llm.cli:main"
+colab-mcp-bridge = "colab_llm.mcp_bridge:main"
+
+[project.urls]
+Homepage = "https://github.com/velaia/colab-llm"
+Repository = "https://github.com/velaia/colab-llm"
+Issues = "https://github.com/velaia/colab-llm/issues"
+
+[tool.setuptools.packages.find]
+include = ["colab_llm*"]

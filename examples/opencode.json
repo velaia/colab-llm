@@ -1,0 +1,28 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "colab-llm": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Colab LLM (Tailscale)",
+      "options": {
+        "baseURL": "https://colab-llm.<your-tailnet>.ts.net/v1",
+        "apiKey": "{file:~/.config/colab-llm/api_key}"
+      },
+      "models": {
+        "qwen3-32b": {
+          "name": "Qwen3 32B (Colab)",
+          "tool_call": true,
+          "reasoning": true,
+          "modalities": {
+            "input": ["text"],
+            "output": ["text"]
+          },
+          "limit": {
+            "context": 65536,
+            "output": 16384
+          }
+        }
+      }
+    }
+  }
+}

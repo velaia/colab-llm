@@ -1,0 +1,17 @@
+{
+  "my-coding-model": {
+    "repo": "unsloth/Qwen3-32B-GGUF",
+    "alias": "my-coding-model",
+    "description": "Custom Qwen3-32B preset with Q6_K quant and 64k context",
+    "quant": "Q6_K",
+    "quant_fallbacks": ["Q5_K_M", "Q4_K_M"],
+    "ctx_size": 65536,
+    "parallel_slots": 2,
+    "kv_cache_type": "q8_0",
+    "temp": 0.6,
+    "top_k": 20,
+    "top_p": 0.95,
+    "reasoning": true,
+    "tool_call": true
+  }
+}
