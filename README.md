@@ -221,18 +221,6 @@ If you prefer clicking through a browser notebook, open [notebooks/colab_llm.ipy
 
 ---
 
-## Development & Tests
-
-```bash
-# POSIX shell wrapper syntax check
-sh -n ./colab-llm
-
-# Run stdlib unit test suite
-python3 -m unittest discover -s tests -v
-```
-
----
-
 ## License
 
 Licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** (`LicenseRef-MITNC-1.0`). See [LICENSE](LICENSE) for full terms.

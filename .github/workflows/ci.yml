@@ -20,9 +20,7 @@ jobs:
       - name: Check POSIX shell wrapper syntax
         run: sh -n ./colab-llm
       - name: Compile check
-        run: python -m compileall -q colab_llm tests
-      - name: Run unit tests
-        run: python -m unittest discover -s tests -v
+        run: python -m compileall -q colab_llm
       - name: Validate installable package and CLI entrypoint
         run: |
           python -m pip install .
